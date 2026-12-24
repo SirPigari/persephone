@@ -1,0 +1,11 @@
+main
+watcher
+watcher_bytes
+nob
+nob.old
+*.exe
+main.c
+example
+tests/**
+!tests/*.c
+watcher.log
