@@ -5,6 +5,15 @@ Small library for saving a state inside the executable itself for programs that 
 > [!WARNING]  
 > Persephone is in *early* stages of development. Currently works only on linux.
 
+I made this library specifically single file executables that should be portable.
+So basically if you dont want to save your state in some random ahh file in some random ahh path and want to be actually portable, so when you send ONLY the executable to someone
+they still get the state. 
+
+### Disadvantages
+
+- You cant certify any file that uses persephone (because the signature is changing)
+- Antivirus may flag the file for suspicious activity
+
 ## Usage
 
 First, you need to compile nob.
